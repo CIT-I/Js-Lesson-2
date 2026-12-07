@@ -13,7 +13,7 @@ In this Lesson, you are going to practice operators, and conditionals using Js.
 
 Read the Comparison & Arithmetic & Logical operators sections of this article: [Comparison & Arithmetic & Logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)
 
-- use the modulo `%` and strict equal operator (`===`) to log a boolean (`true`/`false`) value for each of the following questions:
+- use the modulo `%` and strict equal operator `===` to log a boolean (`true`/`false`) value for each of the following questions:
   - is 29580 a multiple of 6
   - is 392 a multiple of 8
   - is 1875 a multiple of 3
