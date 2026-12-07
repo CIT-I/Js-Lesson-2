@@ -20,6 +20,8 @@ Read the Comparison & Arithmetic & Logical operators sections of this article: [
   - is 27938 a multiple of 39
   - is 677312 a multiple of 76
 - create a function - `distance` with parameters `x1`, `y1`, `x2`, `y2` that logs the distance between two points ($\sqrt{(x2-x1)^2 + (y2-y1)^2}$). Keep in mind that $x^{1/2}$ === $\sqrt{x}$
+- using comments (`//`) state the boolean (`true`/`false`) value of the following. You can check your answers after by logging the expressions
+  - 
 
 ## 2.2 Conditionals
 
