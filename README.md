@@ -22,6 +22,15 @@ Read the Comparison & Arithmetic & Logical operators sections of this article: [
 - create a function - `distance` with parameters `x1`, `y1`, `x2`, `y2` that logs the distance between two points ($`\sqrt{(x2-x1)^2 + (y2-y1)^2}`$). Keep in mind that $`x^{1/2}`$ === $`\sqrt{x}`$
 - using comments (`//`) state the boolean (`true`/`false`) value of the following. You can check your answers after by logging the expressions
   - `true && false`
+  - `true || false`
+  - `true && (!false)`
+  - `(true && false) && (true && true)`
+  - `(true || false) && (false || true)`
+  - `(!true) || (false && true)`
+  - `!(true && false)`
+  - `(5 > 7) || (3 > -1)`
+  - `(8!==3) && (false || true)`
+  - `((4 >= -5) === false) !== (true && false)`
 
 ## 2.2 Conditionals
 
