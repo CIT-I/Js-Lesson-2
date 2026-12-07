@@ -13,6 +13,12 @@ In this Lesson, you are going to practice operators, and conditionals using Js.
 
 Read the Comparison & Arithmetic & Logical operators sections of this article: [Comparison & Arithmetic & Logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)
 
+- use the modulo `%` and strict equal operator (`===`) to log a boolean (`true`/`false`) value for each of the following questions:
+  - is 29580 a multiple of 6
+  - is 392 a multiple of 8
+  - is 1875 a multiple of 3
+  - is 27938 a multiple of 39
+  - is 677312 a multiple of 76
 - create a function - `distance` with parameters `x1`, `y1`, `x2`, `y2` that logs the distance between two points ($\sqrt{(x2-x1)^2 + (y2-y1)^2}$). Keep in mind that $x^{1/2}$ === $\sqrt{x}$
 - create index.js
 - in index.html, add the `script` tag to end of the `body` tag with the source pointing to index.js
