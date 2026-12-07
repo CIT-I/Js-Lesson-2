@@ -20,7 +20,9 @@ Read the Comparison & Arithmetic & Logical operators sections of this article: [
 - open the debug panel, make sure 'Hello World' is logged in the console
 
 ## 2.2 Conditionals
+
 Read the You can have it on one condition! & if...else statements sections of this article: [You can have it on one condition! & if...else statements](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals)
+
 Watch this video: [JavaScript if else](https://youtu.be/IsG4Xd6LlsM?si=P7cMbmsp6DcaFHtx)
 
 - define a variable `x`, assign it the value of `10`
