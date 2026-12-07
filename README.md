@@ -40,7 +40,7 @@ Watch this video: [JavaScript if else](https://youtu.be/IsG4Xd6LlsM?si=P7cMbmsp6
 
 - create a function - `findVal` with a parameter `val` that logs if `val` is greater than, less than, or equal to 0
   - call `findVal` with arguments `10`. `-10`, and `0` respectively
-- create a function - `hello_world` with parameter `word` that logs `"hello world"` by adding `"hello "` or `" world"` depending on if the argument is `"hello"` or `"world"` to log `"hello wold"` regardless
+- create a function - `hello_world` with a parameter `word` that logs `"hello world"` by adding `"hello "` or `" world"` depending on if the argument is `"hello"` or `"world"` to log `"hello wold"` regardless
 
 ## 2.3 Application
 
