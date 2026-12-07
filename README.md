@@ -13,7 +13,7 @@ In this Lesson, you are going to practice operators, and conditionals using Js.
 
 Read the Comparison & Arithmetic & Logical operators sections of this article: [Comparison & Arithmetic & Logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)
 
-- create a function - `distance` with parameters `x1`, `y1`, `x2`, `y2` that logs the distance between two points ($\sqrt{(x2-x1)^2 + (y2-y1)^2}$). Keep in mind that ${x^(1/2)}$ === $\sqrt{x}$
+- create a function - `distance` with parameters `x1`, `y1`, `x2`, `y2` that logs the distance between two points ($\sqrt{(x2-x1)^2 + (y2-y1)^2}$). Keep in mind that $x^{1/2}$ === $\sqrt{x}$
 - create index.js
 - in index.html, add the `script` tag to end of the `body` tag with the source pointing to index.js
 - in index.js, try adding `console.log('Hello World');`
