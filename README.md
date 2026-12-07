@@ -11,7 +11,7 @@ In this Lesson, you are going to practice operators, and conditionals using Js.
 
 ## 2.1 Operators
 
-Watch the JavaScript in Browsers & Separation of Concerns chapters of this video: [JavaScript in Browsers + Separation of Concerns](https://youtu.be/W6NZfCO5SIk?t=472&si=1nPXRaEqzGtXf6Qf)
+Read the Comparison & Arithmetic & Logical operators sections of this article: [Comparison & Arithmetic & Logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)
 
 - create index.html, add the boilerplate (`html`, `head`, & `body` tags)
 - create index.js
@@ -20,7 +20,8 @@ Watch the JavaScript in Browsers & Separation of Concerns chapters of this video
 - open the debug panel, make sure 'Hello World' is logged in the console
 
 ## 2.2 Conditionals
-Watch the Variables & Constants & Primitive Types & Dynamic Typing chapters of this video: [Variables + Constants + Primitive Types + Dynamic Typing](https://youtu.be/W6NZfCO5SIk?t=971&si=Ms8-8edGrjZ9IQW6)
+Read the You can have it on one condition! & if...else statements sections of this article: [You can have it on one condition! & if...else statements](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals)
+Watch this video: [JavaScript if else](https://youtu.be/IsG4Xd6LlsM?si=P7cMbmsp6DcaFHtx)
 
 - define a variable `x`, assign it the value of `10`
 - log `x` in the console
