@@ -15,7 +15,7 @@ Read the Comparison & Arithmetic & Logical operators sections of this article: [
 
 - use the modulo `%` and strict equal operator `===` to log a boolean (`true`/`false`) value for each of the following questions:
   - is 29580 a multiple of 6
-  - is 392 a multiple of 8
+  - is 394 a multiple of 8
   - is 1875 a multiple of 3
   - is 27938 a multiple of 39
   - is 677312 a multiple of 76
@@ -27,18 +27,12 @@ Read the You can have it on one condition! & if...else statements sections of th
 
 Watch this video: [JavaScript if else](https://youtu.be/IsG4Xd6LlsM?si=P7cMbmsp6DcaFHtx)
 
-- define a variable `x`, assign it the value of `10`
-- log `x` in the console
-- assign `x` the value of `20`
-- log `x` in the console again after `20` is assigned to it
-- define a constant `hoursInDay`, assign it the value of `24`
-- try to assign `hoursInDay` the value of `12`, notice the error (delete line after)
-- define a variable `y`, assign it the value of `"text"`
-- define a variable `z`, assign it the value of `true`
-- log `typeof(x)`, `typeof(y)`, and `typeof(z)`
-- assign `x` the value of `"twenty"`
-- log `typeof(x)` again
+- create a function - `findVal` with a parameter `val` that logs if `val` is greater than, less than, or equal to 0
+  - call `findVal` with arguments `10`. `-10`, and `0` respectively
+- create a function - `hello_world` with parameter `word` that logs `"hello world"` by adding `"hello "` or `" world"` depending on if the argument is `"hello"` or `"world"` to log `"hello wold"` regardless
 
 ## 2.3 Application
 
 Create a function - `is_even` with a parameter - `num`, that returns `true` if argument is even and `false` if it is odd.
+
+Create a function - `game` with parameters - `p1`, `p2` that logs `p1 wins`, `p2 wins`, or `draw` based on the outcome of rock, paper, scissors. Call `game` with arguments `"rock", "paper"`, `"paper", "paper"`, and `"scissors", "paper"` respectively. Make sure the functions logs the correct outcome for each.
