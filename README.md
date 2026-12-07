@@ -20,10 +20,6 @@ Read the Comparison & Arithmetic & Logical operators sections of this article: [
   - is 27938 a multiple of 39
   - is 677312 a multiple of 76
 - create a function - `distance` with parameters `x1`, `y1`, `x2`, `y2` that logs the distance between two points ($\sqrt{(x2-x1)^2 + (y2-y1)^2}$). Keep in mind that $x^{1/2}$ === $\sqrt{x}$
-- create index.js
-- in index.html, add the `script` tag to end of the `body` tag with the source pointing to index.js
-- in index.js, try adding `console.log('Hello World');`
-- open the debug panel, make sure 'Hello World' is logged in the console
 
 ## 2.2 Conditionals
 
